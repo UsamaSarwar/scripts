@@ -1,0 +1,13 @@
+# TikTok URLs for testing
+
+# Sample URLs for batch processing
+https://www.tiktok.com/@usamasarwarpro/video/7445336333809110280
+
+# Add more URLs here, one per line
+# https://www.tiktok.com/@username/video/1234567890
+# https://www.tiktok.com/@anotheruser/video/9876543210
+
+# Supported URL formats:
+# https://www.tiktok.com/@username/video/1234567890123456789
+# https://vm.tiktok.com/ZMxxxxxx/  (short URLs)
+# https://www.tiktok.com/t/ZTxxxxxx/  (mobile share URLs)

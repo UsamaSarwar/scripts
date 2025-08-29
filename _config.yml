@@ -1,0 +1,37 @@
+theme: jekyll-theme-cayman
+title: "Python Scripts Collection"
+description: "A collection of useful Python scripts for automation and utilities by Usama Sarwar"
+
+# GitHub Pages settings
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# SEO and social
+author: "Usama Sarwar"
+twitter:
+  username: usamasarwar
+  card: summary
+
+social:
+  name: Usama Sarwar
+  links:
+    - https://github.com/UsamaSarwar
+    - https://buymeacoffee.com/usamasarwar
+
+# GitHub repository info
+repository: UsamaSarwar/scripts
+
+# Custom variables
+funding_url: "https://buymeacoffee.com/usamasarwar"
+request_script_url: "https://github.com/UsamaSarwar/scripts/issues/new?template=script_request.md"
+
+# Exclude files from Jekyll build
+exclude:
+  - venv/
+  - __pycache__/
+  - "*.py[cod]"
+  - .git/
+  - .gitignore
+  - requirements.txt

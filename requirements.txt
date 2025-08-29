@@ -1,0 +1,14 @@
+# Legacy Requirements File
+# This file is kept for backward compatibility.
+# For new installations, use: scripts/setup_requirements.py
+
+# HTTP Requests
+requests>=2.31.0
+
+# Add more dependencies as you add new scripts
+# Example:
+# beautifulsoup4>=4.12.0  # For web scraping scripts
+# pandas>=2.0.0           # For data analysis scripts
+# click>=8.0.0            # For CLI applications
+
+# NOTE: New dependencies should be added to scripts/setup_requirements.py
