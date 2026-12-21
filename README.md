@@ -1,155 +1,83 @@
-# Python Scri| Script | Description | Status |
+# Python Scripts Collection
 
-|--------|-------------|--------| | [komarev-view-counter](./scripts/komarev-view-counter/) | GitHub
-profile view counter automation using Komarev service | ✅ Active | |
-[tiktok-views](./scripts/tiktok-views/) | TikTok views vulnerability checker for security research |
-🔍 Research | Collection
+A collection of small Python scripts for automation and everyday utilities.
 
-A collection of useful Python scripts for various automation tasks and utilities.
-
-> **🎯 Need a specific script?** >
+> **Need a specific script?**
 > [Request it here](https://github.com/UsamaSarwar/scripts/issues/new?template=script_request.md)
-> and I'll do my best to create it for you!
+> and I'll do my best to build it.
 
-## 📋 Available Scripts
+## Available Scripts
 
-| Script                                                  | Description                                                  | Status    |
-| ------------------------------------------------------- | ------------------------------------------------------------ | --------- |
-| [komarev-view-counter](./scripts/komarev-view-counter/) | GitHub profile view counter automation using Komarev service | ✅ Active |
+| Script                                                  | Description                                                                 | Status    |
+| ------------------------------------------------------- | --------------------------------------------------------------------------- | --------- |
+| [komarev-view-counter](./scripts/komarev-view-counter/) | GitHub profile view counter automation using the Komarev service            | Active    |
+| [tiktok-metadata](./scripts/tiktok-metadata/)           | Extracts TikTok video metadata (views, likes, comments, author, music) to JSON | Active |
 
-## 🚀 Quick Start
+Each script folder has its own README with setup and usage details.
 
-1. **Clone the repository**:
+## Quick Start
+
+1. **Clone the repository**
 
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/UsamaSarwar/scripts.git
    cd scripts
    ```
 
-2. **Install dependencies** (one time setup):
+2. **Install dependencies** (one time)
 
    ```bash
-   cd scripts
-   python3 setup_requirements.py
+   python3 scripts/setup_requirements.py
    ```
 
-3. **Navigate to any script folder and run it directly**:
+3. **Run a script**
 
    ```bash
-   cd scripts/script-name
-   python3 script_name.py
+   # GitHub profile view counter
+   cd scripts/komarev-view-counter
+   python3 komarev_view_count_increase.py
+
+   # TikTok metadata for one video, saved as JSON
+   cd scripts/tiktok-metadata
+   python3 cli.py https://www.tiktok.com/@username/video/1234567890 --json
    ```
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 scripts/
-├── README.md                 # This file
-├── LICENSE                   # MIT License
-├── CONTRIBUTING.md           # Contribution guidelines
-├── requirements.txt          # Python dependencies (legacy)
-├── .gitignore               # Git ignore patterns
-├── scripts/                 # All Python scripts organized here
-│   ├── setup_requirements.py   # One-time setup script
-│   ├── komarev-view-counter/    # GitHub view counter script
-│   │   ├── README.md
-│   │   └── komarev_view_count_increase.py
-│   └── [future-scripts]/       # Your future scripts will go here
-├── _layouts/                # Jekyll layouts for GitHub Pages
-├── assets/                  # CSS and other assets
-└── [other-files]/           # Documentation, templates, etc.
+├── README.md
+├── CONTRIBUTING.md
+├── LICENSE                      # MIT
+├── requirements.txt             # Shared dependencies (legacy)
+├── scripts/
+│   ├── setup_requirements.py    # One-time dependency installer
+│   ├── komarev-view-counter/
+│   └── tiktok-metadata/
+├── .templates/                  # Script and README templates for new scripts
+├── _layouts/, assets/, index.md # GitHub Pages site
+└── .github/                     # Issue templates and Pages workflow
 ```
 
-## 🛠️ Development Setup
+## Adding a Script
 
-### System Python
+1. Create a kebab-case folder inside `scripts/` (start from `.templates/`).
+2. Add the script and a README explaining what it does and how to run it.
+3. Add any new dependencies to `scripts/setup_requirements.py`.
+4. Add a row to the table above.
 
-This repository uses **system Python** for all scripts. This approach:
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guidelines.
 
-- ✅ No virtual environment setup required
-- ✅ Simple installation with one setup script
-- ✅ Works with VS Code "Run Code" button out of the box
-- ✅ Easy to get started for new users
+## Security
 
-### Adding New Scripts
+- Never commit API keys, passwords or other secrets.
+- Read configuration from environment variables.
+- Test scripts before opening a pull request.
 
-1. Create a new folder with a descriptive name (use kebab-case) inside the `scripts/` directory
-2. Add your Python script(s) to the folder
-3. Create a README.md explaining what the script does
-4. Add any new dependencies to `scripts/setup_requirements.py`
-5. Update this README's script table
+## License
 
-## 🤝 Contributing
-
-We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
-### How to Contribute
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-script`)
-3. Add your script in a new folder inside the `scripts/` directory
-4. Include proper documentation
-5. Test your script thoroughly
-6. Submit a pull request
-
-### 🎯 Need a Custom Script?
-
-Got an idea for a useful script but don't have time to code it yourself?
-
-**[🔥 Request a Script](https://github.com/UsamaSarwar/scripts/issues/new?template=script_request.md)** -
-Submit a detailed request and I'll consider adding it to the collection!
-
-**Popular request types:**
-
-- 🌐 Web scraping and automation
-- 📊 Data processing and analysis
-- 🔧 System administration tools
-- 📱 Social media automation
-- 📈 Productivity enhancers
-- 🎨 Creative and fun utilities
-
-## 📦 Dependencies
-
-All Python dependencies are managed in the root `requirements.txt` file. Currently includes:
-
-- `requests` - For HTTP requests
-
-## 🔒 Security & Best Practices
-
-- ⚠️ **Never commit sensitive data** (API keys, passwords, etc.)
-- 🛡️ **Use environment variables** for configuration
-- 📝 **Document your scripts thoroughly**
-- 🧪 **Test your scripts before submitting**
-- 💡 **Follow PEP 8** style guidelines
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 📞 Support
-
-If you have questions or need help:
-
-1. Check the individual script's README
-2. Open an issue on GitHub
-3. Start a discussion for general questions
-
-### 💖 Show Your Support
-
-If these scripts are making your life easier, consider supporting the project:
-
-**⭐ Star this repository** if you find it useful!
-
-**🔄 Share with others** who might benefit from these automation tools!
-
-## 🌟 Acknowledgments
-
-- Thanks to all contributors who help improve these scripts
-- Individual script acknowledgments can be found in their respective README files
+MIT. See [LICENSE](LICENSE).
 
 ---
 
-**Happy Scripting! 🐍✨**
-
-_Made with ❤️ by [Usama Sarwar](https://github.com/UsamaSarwar) - Making automation accessible to
-everyone!_
+Made by [Usama Sarwar](https://github.com/UsamaSarwar). If these scripts help you, a star on the repository is appreciated.

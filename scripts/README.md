@@ -9,7 +9,7 @@ own folder with comprehensive documentation.
 | ------------------------------------------------ | ------------------------------------------------------------ | ----------- |
 | [setup_requirements.py](./setup_requirements.py) | One-time setup script to install all dependencies            | 🔧 Setup    |
 | [komarev-view-counter](./komarev-view-counter/)  | GitHub profile view counter automation using Komarev service | ✅ Active   |
-| [tiktok-views](./tiktok-views/)                  | TikTok views vulnerability checker for security research     | 🔍 Research |
+| [tiktok-metadata](./tiktok-metadata/)            | TikTok video metadata extractor (views, likes, author) to JSON | ✅ Active   |
 
 ## 🚀 Getting Started
 
@@ -26,11 +26,7 @@ own folder with comprehensive documentation.
    python3 script_name.py
    ```
 
-   # Follow the script's specific README
-
-   ```
-
-   ```
+   Then follow the script's own README.
 
 ## 📁 Script Structure
 

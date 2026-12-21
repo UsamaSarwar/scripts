@@ -35,7 +35,7 @@ automation and utilities.
 | Script                                                  | Description                                                  | Status                                           |
 | ------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------ |
 | [komarev-view-counter](./scripts/komarev-view-counter/) | GitHub profile view counter automation using Komarev service | <span class="status-active">✅ Active</span>     |
-| [tiktok-views](./scripts/tiktok-views/)                 | TikTok views vulnerability checker for security research     | <span class="status-research">🔍 Research</span> |
+| [tiktok-metadata](./scripts/tiktok-metadata/)           | TikTok video metadata extractor (views, likes, author) to JSON | <span class="status-active">✅ Active</span>     |
 
 _More scripts coming soon! [Request one
 here]({{ site.github.repository_url }}/issues/new?template=script_request.md)_

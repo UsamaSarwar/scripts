@@ -33,3 +33,6 @@ exclude:
   - .git/
   - .gitignore
   - requirements.txt
+  - vendor/
+  - Gemfile
+  - Gemfile.lock
