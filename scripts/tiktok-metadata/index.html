@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang=" en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>TikTok Metadata Extractor | Python Scripts Collection</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="TikTok Metadata Extractor" />
+<meta name="author" content="Usama Sarwar" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="A collection of useful Python scripts for automation and utilities by Usama Sarwar" />
+<meta name="twitter:description" property="og:description" content="A collection of useful Python scripts for automation and utilities by Usama Sarwar" />
+<meta property="og:site_name" content="Python Scripts Collection" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="TikTok Metadata Extractor" />
+<meta name="twitter:site" content="@usamasarwar" />
+<meta name="twitter:creator" content="@Usama Sarwar" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Usama Sarwar"},"description":"A collection of useful Python scripts for automation and utilities by Usama Sarwar","headline":"TikTok Metadata Extractor","url":"/scripts/tiktok-metadata/"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link rel="preload" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,700,700i&display=swap"
+        as="style" type="text/css" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#157878">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="stylesheet" href="/assets/css/style.css?v=32d0e20409d52fe2055818ea81cb5f9e946a553e">
+    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+</head>
+
+<body>
+    <a id="skip-to-content" href="#content">Skip to the content.</a>
+
+    <header class="page-header" role="banner">
+        <h1 class="project-name">TikTok Metadata Extractor</h1>
+        <h2 class="project-tagline">A collection of useful Python scripts for automation and utilities by Usama Sarwar</h2>
+        
+        <a href="https://github.com/UsamaSarwar/scripts" class="btn">View on GitHub</a>
+        
+        
+        <a href="https://github.com/UsamaSarwar/scripts/issues/new?template=script_request.md" class="btn"
+            style="background-color: #28a745; border-color: #28a745; margin-top: 1rem;">🎯 Request Script</a>
+    </header>
+
+    <main id="content" class="main-content" role="main">
+        <h1 id="tiktok-metadata-extractor">TikTok Metadata Extractor</h1>
+
+<p>A comprehensive Python toolkit to extract metadata from TikTok videos including views, likes,
+comments, shares, author information, and more.</p>
+
+<h2 id="project-structure">Project Structure</h2>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>tiktok-metadata/
+├── 📁 src/                    # Source code
+│   ├── tiktok_metadata_extractor.py  # Main extractor class
+│   ├── tiktok_cli.py              # Command line interface
+│   └── batch_extractor.py         # Batch processing
+├── 📁 tests/                  # Test files
+│   ├── test_extractor.py          # Simple integration test
+│   └── test_unit.py               # Unit tests
+├── 📁 examples/               # Example files and scripts
+│   ├── sample_urls.txt            # Sample URLs for testing
+│   ├── test_urls.txt              # More test URLs
+│   └── run_examples.sh            # Example usage script
+├── 📁 output/                 # Generated output files
+│   └── (JSON metadata files)      # Extracted metadata
+├── 📄 main.py                 # Interactive mode entry point
+├── 📄 cli.py                  # CLI entry point
+├── 📄 batch.py                # Batch processing entry point
+├── 📄 requirements.txt        # Dependencies
+└── 📄 README.md              # This file
+</code></pre></div></div>
+
+<h2 id="features">Features</h2>
+
+<ul>
+  <li>📊 <strong>Video Statistics</strong>: Views, likes, comments, shares, downloads</li>
+  <li>👤 <strong>Author Information</strong>: Username, nickname, verification status, follower count, etc.</li>
+  <li>🎥 <strong>Video Details</strong>: Description, duration, creation date, resolution</li>
+  <li>🎵 <strong>Music Information</strong>: Track title, artist, original audio status</li>
+  <li>📈 <strong>Engagement Rates</strong>: Like rate, comment rate, share rate calculations</li>
+  <li>💾 <strong>Export Options</strong>: Save metadata to JSON file</li>
+  <li>🔄 <strong>Multiple Extraction Methods</strong>: SIGI_STATE, UNIVERSAL_DATA, regex fallbacks</li>
+</ul>
+
+<h2 id="installation">Installation</h2>
+
+<ol>
+  <li>Install Python 3.6 or higher</li>
+  <li>Install required dependencies:
+    <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>pip <span class="nb">install</span> <span class="nt">-r</span> requirements.txt
+</code></pre></div>    </div>
+  </li>
+</ol>
+
+<h2 id="usage">Usage</h2>
+
+<h3 id="interactive-mode">Interactive Mode</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>python main.py
+</code></pre></div></div>
+
+<h3 id="command-line-interface">Command Line Interface</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Basic usage</span>
+python cli.py https://www.tiktok.com/@username/video/1234567890
+
+<span class="c"># Save to JSON file</span>
+python cli.py https://www.tiktok.com/@username/video/1234567890 <span class="nt">--json</span>
+
+<span class="c"># Quiet mode (minimal output)</span>
+python cli.py https://www.tiktok.com/@username/video/1234567890 <span class="nt">--quiet</span> <span class="nt">--json</span>
+
+<span class="c"># Custom JSON filename</span>
+python cli.py https://www.tiktok.com/@username/video/1234567890 <span class="nt">--json</span> <span class="nt">--output</span> my_video.json
+</code></pre></div></div>
+
+<h3 id="batch-processing">Batch Processing</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Process URLs from a text file (one URL per line)</span>
+python batch.py examples/sample_urls.txt output.json
+
+<span class="c"># Process multiple URLs directly</span>
+python batch.py url1 url2 url3
+</code></pre></div></div>
+
+<h3 id="testing">Testing</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Run unit tests</span>
+python <span class="nt">-m</span> pytest tests/
+
+<span class="c"># Run simple integration test</span>
+python tests/test_extractor.py
+
+<span class="c"># Run examples</span>
+<span class="nb">cd </span>examples <span class="o">&amp;&amp;</span> ./run_examples.sh
+</code></pre></div></div>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>python test_extractor.py <span class="o">[</span>url]
+</code></pre></div></div>
+
+<h3 id="batch-processing-1">Batch Processing</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Process URLs from a text file (one URL per line)</span>
+python batch_extractor.py urls.txt output.json
+
+<span class="c"># Process multiple URLs directly</span>
+python batch_extractor.py url1 url2 url3
+</code></pre></div></div>
+
+<h3 id="example-output">Example Output</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>📊 TIKTOK VIDEO METADATA
+================================================================================
+🆔 Video ID: 7445336333809110280
+🔗 URL: https://www.tiktok.com/@usamasarwarpro/video/7445336333809110280
+
+📈 STATISTICS:
+   👁️  Views: 1,234,567 (1.2M)
+   ❤️  Likes: 123,456 (123.5K)
+   💬 Comments: 12,345 (12.3K)
+   🔄 Shares: 1,234 (1.2K)
+
+📊 ENGAGEMENT RATES:
+   ❤️  Like Rate: 10.00%
+   💬 Comment Rate: 1.00%
+   🔄 Share Rate: 0.10%
+
+👤 AUTHOR:
+   Username: @usamasarwarpro
+   Nickname: Usama Sarwar
+   Verified: ✅
+   Followers: 100,000 (100.0K)
+   Following: 500
+   Total Likes: 1,000,000 (1.0M)
+   Videos: 250
+</code></pre></div></div>
+
+<h2 id="supported-data">Supported Data</h2>
+
+<p>The extractor can retrieve the following information:</p>
+
+<h3 id="video-statistics">Video Statistics</h3>
+
+<ul>
+  <li>View count</li>
+  <li>Like count</li>
+  <li>Comment count</li>
+  <li>Share count</li>
+  <li>Download count (if available)</li>
+</ul>
+
+<h3 id="author-information">Author Information</h3>
+
+<ul>
+  <li>Username (@handle)</li>
+  <li>Display nickname</li>
+  <li>Verification status</li>
+  <li>Follower count</li>
+  <li>Following count</li>
+  <li>Total likes received</li>
+  <li>Video count</li>
+</ul>
+
+<h3 id="video-details">Video Details</h3>
+
+<ul>
+  <li>Video description/caption</li>
+  <li>Duration (in seconds)</li>
+  <li>Creation timestamp</li>
+  <li>Video resolution (width x height)</li>
+  <li>Video ratio</li>
+</ul>
+
+<h3 id="music-information">Music Information</h3>
+
+<ul>
+  <li>Track title</li>
+  <li>Artist/creator name</li>
+  <li>Original audio indicator</li>
+  <li>Music duration</li>
+</ul>
+
+<h3 id="calculated-metrics">Calculated Metrics</h3>
+
+<ul>
+  <li>Like rate (likes/views %)</li>
+  <li>Comment rate (comments/views %)</li>
+  <li>Share rate (shares/views %)</li>
+</ul>
+
+<h2 id="how-it-works">How It Works</h2>
+
+<p>The script uses multiple extraction methods for maximum reliability:</p>
+
+<ol>
+  <li><strong>SIGI_STATE Method</strong>: Extracts data from TikTok’s client-side state object</li>
+  <li><strong>UNIVERSAL_DATA Method</strong>: Fallback to TikTok’s rehydration data</li>
+  <li><strong>Regex Patterns</strong>: Last resort extraction using pattern matching</li>
+</ol>
+
+<h2 id="output-formats">Output Formats</h2>
+
+<ul>
+  <li><strong>Console Display</strong>: Formatted, human-readable output</li>
+  <li><strong>JSON Export</strong>: Complete metadata saved to timestamped file</li>
+</ul>
+
+<h2 id="legal-notice">Legal Notice</h2>
+
+<p>This tool is for educational and research purposes only. Please respect TikTok’s Terms of Service
+and rate limiting. The script includes built-in delays and uses respectful scraping practices.</p>
+
+<h2 id="requirements">Requirements</h2>
+
+<ul>
+  <li>Python 3.6+</li>
+  <li>requests library</li>
+  <li>Internet connection</li>
+</ul>
+
+<h2 id="troubleshooting">Troubleshooting</h2>
+
+<h3 id="common-issues">Common Issues</h3>
+
+<ol>
+  <li>
+    <p><strong>“Could not extract metadata”</strong></p>
+
+    <ul>
+      <li>The video might be private or deleted</li>
+      <li>TikTok might have updated their page structure</li>
+      <li>Network connectivity issues</li>
+    </ul>
+  </li>
+  <li>
+    <p><strong>“Request timed out”</strong></p>
+
+    <ul>
+      <li>Check your internet connection</li>
+      <li>The TikTok servers might be slow</li>
+      <li>Try again after a few minutes</li>
+    </ul>
+  </li>
+  <li>
+    <p><strong>Missing statistics</strong></p>
+    <ul>
+      <li>Some videos might have limited public data</li>
+      <li>Private accounts may restrict metadata access</li>
+    </ul>
+  </li>
+</ol>
+
+<h3 id="tips-for-best-results">Tips for Best Results</h3>
+
+<ul>
+  <li>Use public video URLs</li>
+  <li>Ensure the video is not deleted or private</li>
+  <li>Wait a few seconds between requests if running multiple extractions</li>
+  <li>Check that the URL format is correct</li>
+</ul>
+
+<h2 id="example-urls">Example URLs</h2>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>https://www.tiktok.com/@username/video/1234567890123456789
+https://vm.tiktok.com/ZMxxxxxx/
+https://www.tiktok.com/t/ZTxxxxxx/
+</code></pre></div></div>
+
+<h2 id="license">License</h2>
+
+<p>MIT License - See LICENSE file for details.</p>
+
+
+        <footer class="site-footer">
+            <div
+                style="text-align: center; margin-bottom: 2rem; padding: 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 10px; color: white;">
+                <h3 style="margin-bottom: 1rem; color: white;">💖 Support This Project</h3>
+                <p style="margin-bottom: 1.5rem; font-size: 1.1rem;">These scripts save you time and effort. Show your
+                    appreciation!</p>
+                <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                    <a href="https://github.com/UsamaSarwar/scripts/issues/new?template=script_request.md"
+                        style="background: #28a745; color: white; padding: 0.75rem 1.5rem; border-radius: 25px; text-decoration: none; font-weight: bold; display: inline-flex; align-items: center; gap: 0.5rem;">
+                        🎯 Request a Script
+                    </a>
+                    <a href="https://github.com/UsamaSarwar/scripts"
+                        style="background: transparent; color: white; padding: 0.75rem 1.5rem; border: 2px solid white; border-radius: 25px; text-decoration: none; font-weight: bold; display: inline-flex; align-items: center; gap: 0.5rem;">
+                        ⭐ Star on GitHub
+                    </a>
+                </div>
+            </div>
+
+            
+            <span class="site-footer-owner"><a href="https://github.com/UsamaSarwar/scripts">scripts</a> is maintained by <a href="https://github.com/UsamaSarwar">UsamaSarwar</a>.</span>
+            
+            <span class="site-footer-credits">This page was generated by <a href="https://pages.github.com">GitHub
+                    Pages</a>.</span>
+            <div style="margin-top: 1rem; text-align: center;">
+                <small>Made with ❤️ by <a href="https://github.com/UsamaSarwar">Usama Sarwar</a> - Making automation
+                    accessible to everyone!</small>
+            </div>
+        </footer>
+    </main>
+</body>
+
+</html>
