@@ -52,12 +52,6 @@ assignees: ["UsamaSarwar"]
 
 ---
 
-### 💖 Support the Developer
-
-If this script request is important to you, consider
-[buying me a coffee](https://buymeacoffee.com/usamasarwar) to support the development of more useful
-scripts! ☕
-
 ### 🤝 Want to Contribute?
 
 Feel free to implement this script yourself and submit a pull request! Check out our

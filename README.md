@@ -7,9 +7,6 @@ profile view counter automation using Komarev service | ✅ Active | |
 
 A collection of useful Python scripts for various automation tasks and utilities.
 
-> **💖 Enjoying these scripts?** Consider [buying me a coffee](https://buymeacoffee.com/usamasarwar)
-> to support development of more useful tools! ☕
->
 > **🎯 Need a specific script?** >
 > [Request it here](https://github.com/UsamaSarwar/scripts/issues/new?template=script_request.md)
 > and I'll do my best to create it for you!
@@ -141,14 +138,6 @@ If you have questions or need help:
 
 If these scripts are making your life easier, consider supporting the project:
 
-**☕ [Buy Me a Coffee](https://buymeacoffee.com/usamasarwar)** - Your support helps me:
-
-- 🚀 Develop new useful scripts
-- 🐛 Fix bugs and improve existing tools
-- 📚 Create better documentation
-- ⚡ Respond to script requests faster
-- 🎯 Focus on what matters most to the community
-
 **⭐ Star this repository** if you find it useful!
 
 **🔄 Share with others** who might benefit from these automation tools!
@@ -157,7 +146,6 @@ If these scripts are making your life easier, consider supporting the project:
 
 - Thanks to all contributors who help improve these scripts
 - Individual script acknowledgments can be found in their respective README files
-- Special thanks to everyone who supports the project through coffee donations! ☕
 
 ---
 

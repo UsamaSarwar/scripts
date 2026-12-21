@@ -3,9 +3,6 @@
 Thank you for your interest in contributing to this collection of Python scripts! We welcome
 contributions from developers of all skill levels.
 
-> **💖 Before you start:** If you find this project helpful, consider
-> [buying me a coffee](https://buymeacoffee.com/usamasarwar) to support ongoing development! ☕
-
 ## 🎯 How to Contribute
 
 ### 1. Types of Contributions

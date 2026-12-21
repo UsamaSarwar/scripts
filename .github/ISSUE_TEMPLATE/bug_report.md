@@ -47,9 +47,3 @@ assignees: ["UsamaSarwar"]
 <!-- Any additional information about the problem -->
 
 ---
-
-### 💖 Support the Developer
-
-Found this project helpful despite the bug? Consider
-[buying me a coffee](https://buymeacoffee.com/usamasarwar) to support ongoing development and bug
-fixes! ☕

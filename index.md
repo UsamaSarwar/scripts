@@ -23,7 +23,6 @@ automation and utilities.
   <h3>💖 Love These Scripts?</h3>
   <p>Your support helps me create more useful automation tools for everyone!</p>
   <div class="funding-buttons">
-    <a href="https://buymeacoffee.com/usamasarwar" class="funding-btn btn-coffee">☕ Buy Me a Coffee</a>
     <a href="{{ site.github.repository_url }}/issues/new?template=script_request.md" class="funding-btn btn-request">🎯 Request a Script</a>
     <a href="{{ site.github.repository_url }}" class="funding-btn btn-star">⭐ Star on GitHub</a>
   </div>
